@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" role="img" aria-label="Timeline of the five UN space treaties and the Artemis Accords, 1967 to 2020">
+<defs><linearGradient id="scroll" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#171208"/><stop offset="0.5" stop-color="#241b0d"/><stop offset="1" stop-color="#171208"/>
+</linearGradient></defs>
+<rect width="920" height="430" fill="#100c06"/>
+<rect x="26" y="86" width="868" height="258" rx="18" fill="url(#scroll)" stroke="#4a3f28"/>
+<text x="64" y="42" fill="#f3ead2" font-family="system-ui,sans-serif" font-size="22" font-weight="bold">ARA 1465 · Space Law Notebook — the treaty scroll, 1967–2020</text>
+<text x="64" y="66" fill="#b3a582" font-family="system-ui,sans-serif" font-size="13.5">Five binding UN space treaties (solid seals) and the non-binding Artemis Accords (dashed seal) · evenly spaced, not to scale · educational, not legal advice</text>
+<g font-family="system-ui,sans-serif">
+<line x1="50" y1="215" x2="870" y2="215" stroke="#d6c48f" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="104.0" y1="208" x2="104.0" y2="222" stroke="#4a3f28" stroke-width="1.5"/>
+<line x1="246.4" y1="208" x2="246.4" y2="222" stroke="#4a3f28" stroke-width="1.5"/>
+<line x1="388.8" y1="208" x2="388.8" y2="222" stroke="#4a3f28" stroke-width="1.5"/>
+<line x1="531.2" y1="208" x2="531.2" y2="222" stroke="#4a3f28" stroke-width="1.5"/>
+<line x1="673.6" y1="208" x2="673.6" y2="222" stroke="#4a3f28" stroke-width="1.5"/>
+<line x1="816.0" y1="208" x2="816.0" y2="222" stroke="#4a3f28" stroke-width="1.5"/>
+<line x1="104.0" y1="215" x2="104.0" y2="181" stroke="#6b5a36" stroke-width="1.6"/>
+<circle cx="104.0" cy="215" r="17" fill="#d6c48f" stroke="#8a7648" stroke-width="2"/><circle cx="104.0" cy="215" r="10.5" fill="none" stroke="#241c0e" stroke-width="1.6"/><path d="M 104.0 209 l 1.9 3.9 4.3 .6 -3.1 3 .7 4.3 -3.8 -2 -3.8 2 .7 -4.3 -3.1 -3 4.3 -.6 Z" fill="#241c0e"/>
+<text x="104.0" y="93" fill="#d6c48f" font-size="19" font-weight="bold" text-anchor="middle">1967</text>
+<text x="104.0" y="115" fill="#f3ead2" font-size="14.5" font-weight="bold" text-anchor="middle">Outer Space</text>
+<text x="104.0" y="134" fill="#b3a582" font-size="12" text-anchor="middle">binding treaty</text>
+<line x1="246.4" y1="215" x2="246.4" y2="249" stroke="#6b5a36" stroke-width="1.6"/>
+<circle cx="246.4" cy="215" r="17" fill="#d6c48f" stroke="#8a7648" stroke-width="2"/><circle cx="246.4" cy="215" r="10.5" fill="none" stroke="#241c0e" stroke-width="1.6"/><path d="M 246.4 209 l 1.9 3.9 4.3 .6 -3.1 3 .7 4.3 -3.8 -2 -3.8 2 .7 -4.3 -3.1 -3 4.3 -.6 Z" fill="#241c0e"/>
+<text x="246.4" y="285" fill="#d6c48f" font-size="19" font-weight="bold" text-anchor="middle">1968</text>
+<text x="246.4" y="307" fill="#f3ead2" font-size="14.5" font-weight="bold" text-anchor="middle">Rescue</text>
+<text x="246.4" y="326" fill="#b3a582" font-size="12" text-anchor="middle">binding treaty</text>
+<line x1="388.8" y1="215" x2="388.8" y2="181" stroke="#6b5a36" stroke-width="1.6"/>
+<circle cx="388.8" cy="215" r="17" fill="#d6c48f" stroke="#8a7648" stroke-width="2"/><circle cx="388.8" cy="215" r="10.5" fill="none" stroke="#241c0e" stroke-width="1.6"/><path d="M 388.8 209 l 1.9 3.9 4.3 .6 -3.1 3 .7 4.3 -3.8 -2 -3.8 2 .7 -4.3 -3.1 -3 4.3 -.6 Z" fill="#241c0e"/>
+<text x="388.8" y="93" fill="#d6c48f" font-size="19" font-weight="bold" text-anchor="middle">1972</text>
+<text x="388.8" y="115" fill="#f3ead2" font-size="14.5" font-weight="bold" text-anchor="middle">Liability</text>
+<text x="388.8" y="134" fill="#b3a582" font-size="12" text-anchor="middle">binding treaty</text>
+<line x1="531.2" y1="215" x2="531.2" y2="249" stroke="#6b5a36" stroke-width="1.6"/>
+<circle cx="531.2" cy="215" r="17" fill="#d6c48f" stroke="#8a7648" stroke-width="2"/><circle cx="531.2" cy="215" r="10.5" fill="none" stroke="#241c0e" stroke-width="1.6"/><path d="M 531.2 209 l 1.9 3.9 4.3 .6 -3.1 3 .7 4.3 -3.8 -2 -3.8 2 .7 -4.3 -3.1 -3 4.3 -.6 Z" fill="#241c0e"/>
+<text x="531.2" y="285" fill="#d6c48f" font-size="19" font-weight="bold" text-anchor="middle">1975</text>
+<text x="531.2" y="307" fill="#f3ead2" font-size="14.5" font-weight="bold" text-anchor="middle">Registration</text>
+<text x="531.2" y="326" fill="#b3a582" font-size="12" text-anchor="middle">binding treaty</text>
+<line x1="673.6" y1="215" x2="673.6" y2="181" stroke="#6b5a36" stroke-width="1.6"/>
+<circle cx="673.6" cy="215" r="17" fill="#d6c48f" stroke="#8a7648" stroke-width="2"/><circle cx="673.6" cy="215" r="10.5" fill="none" stroke="#241c0e" stroke-width="1.6"/><path d="M 673.6 209 l 1.9 3.9 4.3 .6 -3.1 3 .7 4.3 -3.8 -2 -3.8 2 .7 -4.3 -3.1 -3 4.3 -.6 Z" fill="#241c0e"/>
+<text x="673.6" y="93" fill="#d6c48f" font-size="19" font-weight="bold" text-anchor="middle">1979</text>
+<text x="673.6" y="115" fill="#f3ead2" font-size="14.5" font-weight="bold" text-anchor="middle">Moon</text>
+<text x="673.6" y="134" fill="#b3a582" font-size="12" text-anchor="middle">binding treaty</text>
+<line x1="816.0" y1="215" x2="816.0" y2="249" stroke="#6b5a36" stroke-width="1.6"/>
+<circle cx="816.0" cy="215" r="17" fill="none" stroke="#d6c48f" stroke-width="2" stroke-dasharray="5 4"/><path d="M 816.0 209 l 1.9 3.9 4.3 .6 -3.1 3 .7 4.3 -3.8 -2 -3.8 2 .7 -4.3 -3.1 -3 4.3 -.6 Z" fill="#d6c48f"/>
+<text x="816.0" y="285" fill="#d6c48f" font-size="19" font-weight="bold" text-anchor="middle">2020</text>
+<text x="816.0" y="307" fill="#f3ead2" font-size="14.5" font-weight="bold" text-anchor="middle">Artemis Accords</text>
+<text x="816.0" y="326" fill="#b3a582" font-size="12" text-anchor="middle">non-binding</text>
+<text x="64" y="406" fill="#b3a582" font-size="12.5">Summaries are simplified — read the official texts and check which states are parties.</text>
+</g>
+</svg>
